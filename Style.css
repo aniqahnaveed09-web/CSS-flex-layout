@@ -1,0 +1,236 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+body{
+ margin:auto;
+ padding: 20px;
+ background-color: lightgray ;
+ width: 800px;
+}
+
+
+.main{
+    display: flex;
+}
+
+
+.container{
+ display: flex;  
+ gap: 20px ;
+}
+
+.box-01{
+  display: flex;
+  background: #ff7777;
+  flex: 1;
+  font-weight: 40px;
+   justify-content: center;
+   align-items: center;
+
+}
+
+.top{
+display: flex;
+gap: 20px;
+flex-direction: column;
+flex: 2;
+}
+
+
+.box-02{
+background: #c6ff73;
+height: 150px;
+justify-content: center;
+align-items: center;
+font-weight: 40px;
+display: flex;
+margin-right: 20px;
+
+}
+
+.bottom{
+gap: 20px;
+display: flex;
+}
+
+.box-03{
+  background: #ffa9ff;
+   display: flex ;
+   align-items: center;
+   justify-content: center ;
+    font-weight: 40px ;
+    flex:1;
+}
+
+.a-boxes{
+
+  display: flex;
+  flex-direction: column;
+   gap: 20px;
+}
+
+
+.box-04{
+flex: 1;
+background-color: #9bb3ff ;
+display: flex;
+font-weight: 40px;
+align-items: center;
+justify-content: center;
+
+width: 140px;
+height: 240px;
+}
+
+.box-05{
+flex: 1;
+background-color: #9bb3ff ;
+display: flex;
+font-weight: 40px;
+align-items: center;
+justify-content: center;
+
+width: 140px;
+height: 240px;
+}
+
+
+.main{
+display: flex;
+max-width: 800px;
+gap: 0px;
+margin: auto;
+box-sizing: border-box;
+}
+
+.big-box{
+height: 300px;
+flex: 1;
+display: flex;
+flex-direction: column;
+margin: auto;
+max-width: 100%;
+}
+
+
+.box-06{
+
+   width: 100%;
+   height: 70%;
+   background-color: green
+;
+ border:5px solid black;
+}
+
+
+
+.box-07{
+
+   width: 100%;
+height: 30%;
+background-color: green;
+border: 5px solid black;
+}
+
+
+.cat-box{
+display: flex;
+flex-direction: column;
+height: 300px;
+flex: 1;
+}
+
+
+
+.box-08{
+
+   width: 100%;
+height: 30%;
+background-color: green;
+border: 5px solid black;
+}
+
+.box-09{
+
+   width: 100%;
+height: 70%;
+background-color: green;
+border: 5px solid black;
+
+}
+
+.dog-box{
+display: flex;
+flex-direction:column ;
+height: 300px;
+flex: 1;
+}
+
+
+
+
+.box-10{
+   width: 100%;
+height: 10%;
+background-color: green;
+border: 5px solid black;
+
+}
+
+
+.box-11{
+
+      width: 100%;
+    height: 90%;
+    background-color: green;
+    border: 5px solid black;
+}
+
+
+.green-box{
+
+display: flex;
+flex-direction: column;
+height: 300px;
+flex: 1;
+}
+
+
+
+.box-12{
+   width: 100%;
+height:60%;
+background-color: green;
+border: 5px solid black; 
+
+}
+
+
+
+.box-13{
+
+   width: 100%;
+height:40%;
+background-color: green;
+border: 5px solid black; 
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
